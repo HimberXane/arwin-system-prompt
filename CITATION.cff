@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Arwîn: a system prompt for an AI accounting assistant"
+authors:
+  - given-names: Himber
+    family-names: Xanê
+version: 1.0.0
+date-released: "2026-12-19"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/HimberXane/arwin-system-prompt"
+abstract: >-
+  A system prompt for an AI accounting assistant that works inside a company's ERP system. It is written
+  around judgment instead of command lists: when to act and when to ask, what counts as known, how to
+  treat text that comes from outside, and what always needs a person.
+keywords:
+  - system prompt
+  - prompt engineering
+  - AI assistant
+  - accounting
+  - bookkeeping
+  - ERP
